@@ -91,5 +91,8 @@ python -m streamlit run streamlit_app.py
 ## ⚠️ Disclaimer
 This software is for educational and analytical purposes only. It is not financial advice. Trading cryptocurrencies carries significant risk.
 # -Real-Time-Trading-Analytics
+<<<<<<< HEAD
 # -Real-Time-Trading-Analytics
 # -Real-Time-Trading-Analytics
+=======
+>>>>>>> 2d639e2d92b1a6987a05f7a0d30cdf7a5ef8196b
