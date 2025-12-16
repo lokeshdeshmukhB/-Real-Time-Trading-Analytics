@@ -1,0 +1,18 @@
+# Backend Dependencies
+fastapi
+uvicorn[standard]
+websockets
+duckdb
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+
+# Frontend Dependencies
+streamlit
+plotly
+requests
+
+# Development
+python-dotenv
